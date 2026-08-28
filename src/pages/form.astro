@@ -1,0 +1,125 @@
+---
+import  '../styles/webflow.css';
+import  '../styles/lime-ar.webflow.css'
+import  '../styles/normalize.css'
+---
+
+<html data-wf-site="645137c87a1061087852fe70">
+<head>
+  <meta charset="utf-8" />
+  <title>Get Early Access</title>
+  <meta content="Get Early Access" property="og:title" />
+  <meta content="Get Early Access" name="twitter:title" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="/images/favicon.jpg" rel="shortcut icon" type="image/x-icon" />
+  <link href="/images/webclip.jpg" rel="apple-touch-icon" />
+  <script is:inline>
+    !function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);
+  </script>
+</head>
+<body class="body-3">
+
+  <!-- STEP 1: Start / "Bingo!" -->
+  <section class="start-page-sec" id="start-view">
+    <div class="page-wrap is-start">
+      <div class="div-block-20">
+        <div class="div-block-24">
+          <img src="/images/Group-19-3.svg" loading="lazy" alt="" class="image-9" />
+          <a href="/" class="link-3">Back to Home</a>
+        </div>
+        <div>
+          <h1 class="heading-4">Bingo!</h1>
+        </div>
+        <div class="div-block-21">
+          <div class="div-block-22">
+            <div class="text-block-8">Time to dare into a new world.</div>
+          </div>
+          <div class="div-block-23">
+            <a href="#" id="go-to-form" class="mvp-hero-cta is--link is-start">Let's go!</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 2: Form -->
+  <section class="form-section" id="form-view" hidden>
+    <div class="page-wrap is-form">
+      <div class="form-wrap">
+        <div class="div-block-24">
+          <img src="/images/Group-19-3.svg" loading="lazy" alt="" class="image-9" />
+          <a href="/" class="link-3">Back to Home</a>
+        </div>
+        <div class="w-form">
+          <form
+            method="post"
+            class="form"
+            data-form="multistep"
+            name="wf-form-Drop-down"
+            data-name="Drop down"
+            data-enter="true"
+            action="https://limear.us18.list-manage.com/subscribe/post?u=1ef100fb253279fd910b3a48c&id=e43d02234d&f_id=009cc2e1f0"
+            id="wf-form-Drop-down"
+            data-submit="true"
+            target="mc-submit-frame"
+          >
+            <div data-form="step" data-submit="true" class="form-step">
+              <label for="FNAME" class="field-label">What's your name?</label>
+              <input class="text-field w-input" maxlength="256" name="FNAME" data-name="FNAME" placeholder="" type="text" id="FNAME" required />
+              <label for="EMAIL-2" class="field-label">What's your e-mail?</label>
+              <input class="text-field w-input" maxlength="256" name="EMAIL" data-name="EMAIL" placeholder="" type="email" id="EMAIL-2" />
+            </div>
+            <div>
+              <input type="submit" data-wait="Please wait..." data-form="submit-btn" class="mvp-hero-cta is--link formbuttons w-button" value="Finish" />
+            </div>
+          </form>
+
+          <div class="success-message w-form-done" id="success-message" hidden>
+            <div class="text-block-5">Congratulations!</div>
+            <div class="text-block-6">
+              You are now on our waitlist!<br />
+              You'll receive a confirmation email shortly with some more details.
+            </div>
+          </div>
+
+          <div class="w-form-fail" id="fail-message" hidden>
+            <div>Oops! Something went wrong while submitting the form.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden target so the Mailchimp POST doesn't navigate the page away -->
+  <iframe name="mc-submit-frame" title="mailchimp-submit" style="display:none" tabindex="-1"></iframe>
+
+  <script is:inline>
+    const startView = document.getElementById('start-view');
+    const formView = document.getElementById('form-view');
+    const goToForm = document.getElementById('go-to-form');
+
+    goToForm?.addEventListener('click', (e) => {
+      e.preventDefault();
+      startView.hidden = true;
+      formView.hidden = false;
+    });
+
+    const form = document.getElementById('wf-form-Drop-down');
+    const successMessage = document.getElementById('success-message');
+    const failMessage = document.getElementById('fail-message');
+
+    form?.addEventListener('submit', () => {
+      // Cross-origin POST to Mailchimp submits into the hidden iframe above,
+      // so the page never navigates. We can't read the iframe's response
+      // (different origin), so this optimistically shows success once the
+      // request has had a moment to go out. Swap for a server-side proxy
+      // if you need real pass/fail detection.
+      setTimeout(() => {
+        form.hidden = true;
+        successMessage.hidden = false;
+      }, 400);
+    });
+  </script>
+
+</body>
+</html>

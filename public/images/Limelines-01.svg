@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.1.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 2413.6 1091.3" style="enable-background:new 0 0 2413.6 1091.3;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#F1E8D1;}
+	.st1{clip-path:url(#SVGID_00000046318069362757169380000007525964878256548286_);}
+	.st2{opacity:0.15;}
+	.st3{clip-path:url(#SVGID_00000091705375260872993910000005420499294222885027_);}
+	.st4{fill:none;stroke:#009393;stroke-width:1.26;stroke-miterlimit:10;}
+	.st5{fill:none;stroke:#009393;stroke-width:1.25;stroke-miterlimit:10;}
+</style>
+<rect class="st0" width="2413.6" height="1091.3"/>
+<g>
+	<defs>
+		<rect id="SVGID_1_" y="5.7" width="2413.6" height="1080"/>
+	</defs>
+	<clipPath id="SVGID_00000160182088812503187710000014390480622050243987_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<g style="clip-path:url(#SVGID_00000160182088812503187710000014390480622050243987_);">
+		<g class="st2">
+			<g>
+				<defs>
+					<rect id="SVGID_00000110456956900302976160000005244236350749750930_" x="-0.3" y="5.5" width="2414.5" height="1358.2"/>
+				</defs>
+				<clipPath id="SVGID_00000111163855594824752270000017297784866940670884_">
+					<use xlink:href="#SVGID_00000110456956900302976160000005244236350749750930_"  style="overflow:visible;"/>
+				</clipPath>
+				<g style="clip-path:url(#SVGID_00000111163855594824752270000017297784866940670884_);">
+					<path class="st4" d="M2413.6,1023.9C2036,849.7,974.2,418.2,171.2,902.9c-57.6,34.8-114.9,74.9-171.1,121"/>
+					<path class="st4" d="M2413.6,854.2c-175.6-345.1-383.9-710.1-476.6-678.8c-67.1,22.6-7.1,230.8-74.3,386.3
+						C1758.9,802.1,1321.9,984.8,0.1,854.2"/>
+					<path class="st4" d="M2413.6,514.8C2127.2,410.6,1654.8,280.2,1065,303.9C617.1,322,252.1,422.9,0.1,514.8"/>
+					<path class="st4" d="M2413.6,684.5c-186.3-200.1-374.9-306.2-513.8-365.1C1010.5-57.5,80,624.1,0.1,684.5"/>
+					<line class="st4" x1="2413.6" y1="345.1" x2="0.1" y2="345.1"/>
+					<line class="st4" x1="2413.6" y1="175.4" x2="0.1" y2="175.4"/>
+					<line class="st5" x1="2111.9" y1="1363.3" x2="2111.9" y2="5.7"/>
+					<line class="st5" x1="1810.3" y1="1363.3" x2="1810.3" y2="5.7"/>
+					<path class="st5" d="M1508.6,1363.3c-61.9-134.5-160.7-396.7-148.5-737c10-277.9,89.9-493.7,148.5-620.6"/>
+					<line class="st5" x1="1206.9" y1="1363.3" x2="1206.9" y2="5.7"/>
+					<line class="st5" x1="905.2" y1="1363.3" x2="905.2" y2="5.7"/>
+					<line class="st5" x1="603.5" y1="1363.3" x2="603.5" y2="5.7"/>
+					<line class="st5" x1="301.8" y1="1363.3" x2="301.8" y2="5.7"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
